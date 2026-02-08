@@ -1,0 +1,27 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0;
+  text-align: center;
+}
+
+.logo-container {
+  text-align: center;
+}
+
+
+.read-the-docs {
+  color: #888;
+}
+
+.category-image-container {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.category-image {
+  width: 250px;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
